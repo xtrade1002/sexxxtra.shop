@@ -1,0 +1,264 @@
+Id Categoria;Id Padre;Nombre;Padre
+12;2;Adult Toys;
+13;2;Lingerie;
+14;2;Oils and Lubes;
+15;2;Aphrodisiacs;
+16;2;Games;
+142;2;Condoms;
+157;2;Miscellaneous;
+213;2;Offers;
+19;12;Water;Adult Toys
+20;12;Harnesses;Adult Toys
+21;12;Anal;Adult Toys
+23;12;Vibrator Bullets;Adult Toys
+24;12;Intimate Cleaning;Adult Toys
+25;12;Vibrators;Adult Toys
+26;12;Vending Selection;Adult Toys
+27;12;Tuppersex Selection;Adult Toys
+28;12;For Him;Adult Toys
+29;12;Plugs;Adult Toys
+30;12;Penis;Adult Toys
+31;12;Kits/Sets;Adult Toys
+32;12;Batteries;Adult Toys
+33;12;G-Spot;Adult Toys
+34;12;BDSM/Bondage;Adult Toys
+35;12;Vibrator Eggs;Adult Toys
+36;12;Blow-Ups;Adult Toys
+37;12;Glass Toys;Adult Toys
+38;12;Masturbators for Her;Adult Toys
+39;12;Eye-Masks;Adult Toys
+40;12;Swings/Furniture;Adult Toys
+42;12;Dildos;Adult Toys
+43;12;Enlargement Pumps;Adult Toys
+44;12;Stimulator;Adult Toys
+45;12;Special Gays;Adult Toys
+46;13;Mens Underwear;Lingerie
+47;13;Babydoll;Lingerie
+48;13;Bodystocking/Catsuits;Lingerie
+49;13;Corsets;Lingerie
+50;13;Costumes;Lingerie
+51;13;Tights;Lingerie
+52;13;Garter Belts;Lingerie
+53;13;Leggings;Lingerie
+54;13;Bikinis/Swimsuit;Lingerie
+55;13;Accessories;Lingerie
+56;13;Large Sizes;Lingerie
+57;13;Nipple Covers;Lingerie
+58;13;Edible Lingerie;Lingerie
+59;13;Fetish/Bondage;Lingerie
+60;13;Sets with Garters;Lingerie
+61;13;Panties/Thongs/Culottes;Lingerie
+62;13;Teddy/Body;Lingerie
+63;13;Fetish/Leather;Lingerie
+64;13;Dresses;Lingerie
+65;13;2 Pieces Lingerie;Lingerie
+66;14;Creams and Oils for Massages;Oils and Lubes
+67;14;Lubricants;Oils and Lubes
+68;14;Female Orgasm Intensifiers;Oils and Lubes
+69;14;To Increase Male Performance;Oils and Lubes
+70;14;Incense, Candles, Massage, Powders...;Oils and Lubes
+71;15;Pheromone Perfumes;Aphrodisiacs
+72;15;Enhancers;Aphrodisiacs
+73;15;Delay Spray and Creams;Aphrodisiacs
+74;15;Capsules;Aphrodisiacs
+75;15;Sperm Production;Aphrodisiacs
+76;15;Penis Enlargement;Aphrodisiacs
+77;15;Sensitizers;Aphrodisiacs
+78;15;G-Spot;Aphrodisiacs
+79;15;Love Drops;Aphrodisiacs
+80;15;Female Orgasm Enhancers;Aphrodisiacs
+81;16;Dice;Games
+82;16;Card Games;Games
+83;16;Board Games;Games
+84;16;Games for Couples;Games
+85;16;Roulettes;Games
+86;16;Edible Games;Games
+87;16;With shots;Games
+88;16;Cuppons;Games
+143;142;Super Fine;Condoms
+144;142;More 100uds;Condoms
+145;142;Specials;Condoms
+146;142;Female;Condoms
+147;142;Natural Range;Condoms
+148;142;Delayers;Condoms
+149;142;Flavours;Condoms
+150;142;Box of 3;Condoms
+151;142;Without Latex;Condoms
+152;142;XL Size;Condoms
+154;12;Cock Rings;Adult Toys
+155;12;P-Spot;Adult Toys
+156;12;Miscellaneous;Adult Toys
+158;157;Funny Items;Miscellaneous
+159;157;Pole Dance;Miscellaneous
+160;157;Edible;Miscellaneous
+161;157;Menstrual Cup;Miscellaneous
+162;157;DVD;Miscellaneous
+164;157;Erotic Bookstore;Miscellaneous
+165;157;Sex In The Shower;Miscellaneous
+166;157;Tampons;Miscellaneous
+167;157;Tattoos;Miscellaneous
+174;13;Pyjamas;Lingerie
+175;157;Romantic Atmosphere;Miscellaneous
+176;157;Kit Gifts;Miscellaneous
+178;157;POS;Miscellaneous
+183;14;Vegan Products;Oils and Lubes
+190;12;Clitoris Suckers;Adult Toys
+191;12;Fisting;Adult Toys
+194;13;Bra;Lingerie
+195;157;Valentine Day Special;Miscellaneous
+197;142;Dotted;Condoms
+198;157;Parapharmacy;Miscellaneous
+206;12;Outlet Toys;Adult Toys
+208;12;Special Halloween;Adult Toys
+210;12;Sex Dolls;Adult Toys
+214;157;Woman Health;Miscellaneous
+215;157;Outlet;Miscellaneous
+218;157;Packs;Miscellaneous
+219;157;LGBT+ Line;Miscellaneous
+221;13;Braguitas Menstruales;Lingerie
+225;13;Silicone;Lingerie
+241;12;Bolas;Adult Toys
+250;12;Anal Play;Adult Toys
+259;157;Charges;Miscellaneous
+269;157;Bed Sheets;Miscellaneous
+280;12;For Her;Adult Toys
+290;12;Advent Calendar;Adult Toys
+89;24;Intimate Cleaning;Intimate Cleaning
+90;24;Cleaning and Maintenance;Intimate Cleaning
+91;25;G-Spot Vibrators;Vibrators
+92;25;Rotators and Vibrators;Vibrators
+93;25;Vibrators;Vibrators
+94;25;Hi-Tech Vibrators;Vibrators
+95;28;Masturbators for Him;For Him
+96;28;Mouths and Hands;For Him
+97;28;Vaginas and Anus;For Him
+98;28;Penis Enlargement;For Him
+99;28;Accessories for the penis;For Him
+100;28;Penis Extensions;For Him
+101;30;Realistic Penis;Penis
+102;30;Actors Penis;Penis
+103;30;Double Penis;Penis
+104;34;Blindfolds;BDSM/Bondage
+105;34;Shock Therapy;BDSM/Bondage
+106;34;Handcuffs;BDSM/Bondage
+107;34;Spanking;BDSM/Bondage
+108;34;Gags;BDSM/Bondage
+109;34;BDSM;BDSM/Bondage
+110;34;Metal-Chastity Rings;BDSM/Bondage
+111;34;Metal Cock Ring;BDSM/Bondage
+112;34;Accessories;BDSM/Bondage
+113;34;Urethra Dilators;BDSM/Bondage
+116;46;T-Shirts and Bodysuits;Mens Underwear
+117;46;Slips, Thongs and Boxers;Mens Underwear
+118;46;Shorts;Mens Underwear
+119;46;Costumes;Mens Underwear
+120;66;Essential Oils;Creams and Oils for Massages
+121;66;100% Edibles;Creams and Oils for Massages
+122;66;Erotic Arousal;Creams and Oils for Massages
+123;66;Warming Lubricants;Creams and Oils for Massages
+124;66;Massage Oil/Creams;Creams and Oils for Massages
+125;66;Aphrodisiac Effect;Creams and Oils for Massages
+126;66;Massage Kits;Creams and Oils for Massages
+127;66;For the Bath Time;Creams and Oils for Massages
+128;67;Water-based Lubricants;Lubricants
+129;67;Silicone-based Lubricants;Lubricants
+130;67;Edible Lubricants;Lubricants
+131;67;Anal Lubricants;Lubricants
+132;67;Anal Relaxation;Lubricants
+133;67;Flavors;Lubricants
+134;67;Single-Dose;Lubricants
+135;68;Extra Orgasm;Female Orgasm Intensifiers
+136;68;Breast Enlargement;Female Orgasm Intensifiers
+137;68;G-Spot;Female Orgasm Intensifiers
+138;68;Virgin Vagina;Female Orgasm Intensifiers
+139;69;Sperm Production;To Increase Male Performance
+140;69;Male Enhancement Pills;To Increase Male Performance
+141;69;Enhancement Pills;To Increase Male Performance
+153;30;Fantasy Penis;Penis
+168;158;Sashes;Funny Items
+169;158;Drinking Bottles;Funny Items
+170;158;Brooches;Funny Items
+171;158;Accessories/Fun Accessories;Funny Items
+172;158;Aprons;Funny Items
+173;158;Costumes;Funny Items
+179;178;Promotional Signs;POS
+180;178;Catalogs;POS
+181;178;Displays;POS
+182;178;Leaflets;POS
+184;178;Bags;POS
+185;34;Nipple Clamps;BDSM/Bondage
+186;67;Heating Effect;Lubricants
+187;67;Cooling Effect;Lubricants
+189;34;Collars;BDSM/Bondage
+192;34;Leather Cock Rings;BDSM/Bondage
+193;46;2 Pieces Set;Mens Underwear
+196;30;Movable Foreski Penis;Penis
+199;34;Seats and Pillows;BDSM/Bondage
+200;34;Ties;BDSM/Bondage
+201;34;Kits BDSM;BDSM/Bondage
+202;34;Chastity Belts;BDSM/Bondage
+203;34;Ballstrecher;BDSM/Bondage
+204;34;Masks;BDSM/Bondage
+205;178;Signs;POS
+209;30;Squirting Penis;Penis
+217;24;Menstual Cups;Intimate Cleaning
+222;28;Anillos Pene;For Him
+224;46;Silicone;Mens Underwear
+226;25;With APP;Vibrators
+227;25;Small Size;Vibrators
+228;25;Realistics Vibrators;Vibrators
+229;25;Vibradores con Rabbit;Vibrators
+230;25;Finger Vibes;Vibrators
+231;25;Lay-On Vibes;Vibrators
+232;28;Penis Accessories;For Him
+233;25;Couple Vibes;Vibrators
+235;20;Hollow Dildo;Harnesses
+236;20;With Vibration;Harnesses
+237;20;Dobles;Harnesses
+238;20;No Straps;Harnesses
+239;20;No Dildo;Harnesses
+240;20;No Vibration;Harnesses
+242;241;Vaginal Balls;Bolas
+243;241;Anal Balls;Bolas
+244;30;Penis Cloner;Penis
+245;25;Massagers;Vibrators
+246;28;Actor Porn Anus;For Him
+247;28;Penis Pumps;For Him
+248;28;Penis Sleeves;For Him
+249;28;Porn Actres Vaginas;For Him
+251;250;Anal Plug;Anal Play
+252;250;Prostatics;Anal Play
+253;25;Panty Vibrator;Vibrators
+254;158;Confeti;Funny Items
+255;158;Lighter;Funny Items
+256;160;Candy;Edible
+257;160;Chocolate;Edible
+258;160;With Alcohol;Edible
+260;160;Gummies;Edible
+261;160;Edible Lingerie;Edible
+262;160;Lollipops;Edible
+263;160;Edible Powders/Paints;Edible
+264;158;Piggy Bank;Funny Items
+265;160;Sprays/Gloss;Edible
+266;160;Assorted;Edible
+267;158;Straws;Funny Items
+268;158;Shots Glasses;Funny Items
+270;250;Anal Chain;Anal Play
+271;250;With Vibration;Anal Play
+272;250;Anal Dildo;Anal Play
+273;250;Anal Duche;Anal Play
+274;250;Inflatables;Anal Play
+275;160;Food Supplements;Edible
+276;250;Hands/Fist;Anal Play
+277;250;Plugs with Jewel;Anal Play
+278;250;Metal Plugs;Anal Play
+279;34;Specula;BDSM/Bondage
+281;158;Bottle Opener;Funny Items
+282;158;Keychain;Funny Items
+283;158;Frisge Magnets;Funny Items
+284;34;Whip;BDSM/Bondage
+285;34;Paddle;BDSM/Bondage
+286;34;Muzzle;BDSM/Bondage
+287;34;Bondage Tape;BDSM/Bondage
+288;34;Ropes;BDSM/Bondage
+289;34;Feather Tickler;BDSM/Bondage
